@@ -21,6 +21,7 @@ Engenheiro florestal (UNESP), **cofundador da [Ibiraté Consultoria Ambiental](h
 | [ibirate-forest-app](https://github.com/poliana-betella/ibirate-forest-app) | Plugin QGIS que gera buffers de APP e faixas de recomposição em uso consolidado (Lei 12.651/12). Desenvolvido com Poliana Betella e usado na Ibiraté. | Python, PyQGIS | Em uso |
 | Cadastro Arbóreo em campo (Ibiraté Tech) | App de celular para registrar cada árvore com foto e sugestão de espécie, gerando planilha e laudo. | AppSheet, Pl@ntNet | Protótipo |
 | Histórico de uso do solo (Ibiraté Tech) | Plugin QGIS para mostrar as mudanças de uma área ao longo do tempo com imagens de satélite. | Python, PyQGIS | Em planejamento |
+| [Site da Ibiraté](https://www.ibirate.com.br) | Site institucional da consultoria, com soluções para empreendimentos, propriedades rurais e defesa ambiental, portfólio e artigos. Feito com Poliana Betella e Carla. | WordPress | No ar |
 
 ### Publicação
 
