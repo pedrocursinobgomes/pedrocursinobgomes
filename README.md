@@ -17,7 +17,7 @@ Engenheiro florestal (UNESP), **cofundador da [Ibiraté Consultoria Ambiental](h
 
 | Projeto | Descrição | Tecnologia | Status |
 |---|---|---|---|
-| Ibiraté Triagem Ambiental (Ibiraté Tech) | Plugin QGIS que cruza o limite de uma área com bases ambientais oficiais e gera relatório informativo em PDF, mapa e KMZ, com a fonte e a distância de cada restrição. | Python, PyQGIS | Em testes (v0.9.0) |
+| [Ibiraté Triagem Ambiental](https://github.com/ibirate-tech/triagem-ambiental) (Ibiraté Tech) | Plugin QGIS que cruza o limite de uma área com bases ambientais oficiais e gera relatório informativo em PDF, mapa e KMZ, com a fonte e a distância de cada restrição. | Python, PyQGIS | Em testes (v0.9.0) |
 | [ibirate-forest-app](https://github.com/poliana-betella/ibirate-forest-app) | Plugin QGIS que gera buffers de APP e faixas de recomposição em uso consolidado (Lei 12.651/12). Desenvolvido com Poliana Betella e usado na Ibiraté. | Python, PyQGIS | Em uso |
 | Cadastro Arbóreo em campo (Ibiraté Tech) | App de celular para registrar cada árvore com foto e sugestão de espécie, gerando planilha e laudo. | AppSheet, Pl@ntNet | Protótipo |
 | Histórico de uso do solo (Ibiraté Tech) | Plugin QGIS para mostrar as mudanças de uma área ao longo do tempo com imagens de satélite. | Python, PyQGIS | Em planejamento |
